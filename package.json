@@ -2,6 +2,9 @@
   "name": "pieces-android",
   "private": true,
   "version": "0.1.0",
+  "scripts": {
+    "test": "tsx --test apps/proxy/test/seed-queue.test.ts apps/mobile/test/usage-queue.test.ts"
+  },
   "workspaces": [
     "apps/*",
     "packages/*"
